@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+
+mt5_results/checkpoint-*/
+rut5_results/checkpoint-*/
+*.log
